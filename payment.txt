@@ -1,1 +1,1 @@
-amount = round(total * rate)
+amount = round(total * rate, 2)  # fix rounding
